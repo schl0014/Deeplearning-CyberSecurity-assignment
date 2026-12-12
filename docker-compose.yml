@@ -1,8 +1,10 @@
 services:
   lab-env:
     build: .
+    env_file:
+      - .env
     ports:
-      - "8888:8888" # Voor Jupyter Notebook
+      - "8888:8888"
     volumes:
-      - .:/workspace # Mount je huidige map zodat je live bij je datasets en scripts kunt
-    working_dir: /workspace
+      - .:/app
+    working_dir: /app
