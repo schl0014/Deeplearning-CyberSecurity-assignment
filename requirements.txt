@@ -8,4 +8,5 @@ jupyter
 ipykernel
 seaborn
 tensorflow
-statsmodels
+jupyter-collaboration
+python-dotenv
